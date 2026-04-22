@@ -1,0 +1,37 @@
+<!--
+  DTD for output/recipes.xml (Homework 1 - Phase 1 input data).
+
+  Notes / limitations of DTD:
+  - Cannot enforce "at least 20 recipes" (use XSD for that).
+  - Cannot enforce numeric types or enumerations precisely (use XSD for that).
+-->
+
+<!ELEMENT recipeRecommendationInput (user, recipes)>
+<!ATTLIST recipeRecommendationInput
+  generatedAt CDATA #IMPLIED
+  seed CDATA #IMPLIED
+  sourceCollection CDATA #IMPLIED
+>
+
+<!ELEMENT user (name, surname, cookingSkillLevel, preferredCuisineType)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT surname (#PCDATA)>
+<!ELEMENT cookingSkillLevel (#PCDATA)>
+<!ELEMENT preferredCuisineType (#PCDATA)>
+
+<!ELEMENT recipes (recipe+)>
+
+<!ELEMENT recipe (title, cuisineTypes, difficultyLevel, sourceUrl?)>
+<!ATTLIST recipe
+  id CDATA #REQUIRED
+>
+
+<!ELEMENT title (#PCDATA)>
+
+<!-- Exactly 2 cuisineType entries -->
+<!ELEMENT cuisineTypes (cuisineType, cuisineType)>
+<!ELEMENT cuisineType (#PCDATA)>
+
+<!ELEMENT difficultyLevel (#PCDATA)>
+<!ELEMENT sourceUrl (#PCDATA)>
+

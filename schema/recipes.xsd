@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+  <xs:simpleType name="difficultyLevelType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Beginner"/>
+      <xs:enumeration value="Intermediate"/>
+      <xs:enumeration value="Advanced"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="cuisineType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Italian"/>
+      <xs:enumeration value="Asian"/>
+      <xs:enumeration value="Mexican"/>
+      <xs:enumeration value="French"/>
+      <xs:enumeration value="Mediterranean"/>
+      <xs:enumeration value="Indian"/>
+      <xs:enumeration value="American"/>
+      <xs:enumeration value="Middle Eastern"/>
+      <xs:enumeration value="British"/>
+      <xs:enumeration value="Spanish"/>
+      <xs:enumeration value="Greek"/>
+      <xs:enumeration value="Thai"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="recipeRecommendationInput">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="user" type="userType"/>
+        <xs:element name="recipes" type="recipesType"/>
+      </xs:sequence>
+      <xs:attribute name="generatedAt" type="xs:dateTime" use="optional"/>
+      <xs:attribute name="seed" type="xs:long" use="optional"/>
+      <xs:attribute name="sourceCollection" type="xs:anyURI" use="optional"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="userType">
+    <xs:sequence>
+      <xs:element name="name" type="xs:string"/>
+      <xs:element name="surname" type="xs:string"/>
+      <xs:element name="cookingSkillLevel" type="difficultyLevelType"/>
+      <xs:element name="preferredCuisineType" type="cuisineType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="recipesType">
+    <xs:sequence>
+      <!-- Enforce at least 20 recipes -->
+      <xs:element name="recipe" type="recipeType" minOccurs="20" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="recipeType">
+    <xs:sequence>
+      <xs:element name="title" type="xs:string"/>
+      <xs:element name="cuisineTypes" type="cuisineTypesType"/>
+      <xs:element name="difficultyLevel" type="difficultyLevelType"/>
+      <xs:element name="sourceUrl" type="xs:anyURI" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="cuisineTypesType">
+    <xs:sequence>
+      <!-- Exactly 2 cuisines per recipe -->
+      <xs:element name="cuisineType" type="cuisineType" minOccurs="2" maxOccurs="2"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>
+

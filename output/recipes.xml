@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<recipeRecommendationInput generatedAt="2026-04-21T09:44:15.191134600Z" seed="1776764653013" sourceCollection="https://www.bbcgoodfood.com/recipes/collection/budget-autumn">
+      
+  
+  <user>
+        
+    <name>Maria</name>
+        
+    <surname>Stan</surname>
+        
+    <cookingSkillLevel>Advanced</cookingSkillLevel>
+        
+    <preferredCuisineType>Spanish</preferredCuisineType>
+      
+  </user>
+      
+  
+  <recipes>
+            
+    
+    <recipe id="1">
+                  
+      
+      <title>Collection</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Mediterranean</cuisineType>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/collection</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="2">
+                  
+      
+      <title>Creamy pumpkin pasta</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Middle Eastern</cuisineType>
+                        
+        
+        <cuisineType>American</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/creamy-pumpkin-pasta</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="3">
+                  
+      
+      <title>Sausage, mustard &amp; apple hash</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                        
+        
+        <cuisineType>Mediterranean</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Intermediate</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/sausage-mustard-apple-hash</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="4">
+                  
+      
+      <title>Mushroom stroganoff</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/mushroom-stroganoff</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="5">
+                  
+      
+      <title>Beetroot &amp; feta pasta</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Greek</cuisineType>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Intermediate</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/beetroot-feta-pasta</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="6">
+                  
+      
+      <title>Pork &amp; apple burgers</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>American</cuisineType>
+                        
+        
+        <cuisineType>Mediterranean</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/pork-apple-burgers</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="7">
+                  
+      
+      <title>Mushroom soup</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Middle Eastern</cuisineType>
+                        
+        
+        <cuisineType>French</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/mushroom-soup</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="8">
+                  
+      
+      <title>Squash &amp; halloumi flatbreads with sweet chilli beetroot jam</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Spanish</cuisineType>
+                        
+        
+        <cuisineType>Italian</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/squash-halloumi-flatbreads-with-sweet-chilli-beetroot-jam</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="9">
+                  
+      
+      <title>Simple squash risotto</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>American</cuisineType>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Intermediate</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/simple-squash-risotto</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="10">
+                  
+      
+      <title>Slow cooker spiced root &amp; lentil casserole</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/slow-cooker-spiced-root-lentil-casserole</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="11">
+                  
+      
+      <title>Squash &amp; spinach fusilli with pecans</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Indian</cuisineType>
+                        
+        
+        <cuisineType>Spanish</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/squash-spinach-fusilli-pecans</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="12">
+                  
+      
+      <title>Easy vegetable curry</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Middle Eastern</cuisineType>
+                        
+        
+        <cuisineType>French</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/vegetable-curry-crowd</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="13">
+                  
+      
+      <title>Sausage &amp; butternut squash shells</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>French</cuisineType>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/sausage-butternut-squash-shells</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="14">
+                  
+      
+      <title>Autumn vegetable soup with cheesy toasts</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>British</cuisineType>
+                        
+        
+        <cuisineType>Indian</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/autumn-vegetable-soup-cheesy-toasts</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="15">
+                  
+      
+      <title>Mushroom &amp; sausage pasta</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Spanish</cuisineType>
+                        
+        
+        <cuisineType>Asian</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/mushroom-sausage-pasta</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="16">
+                  
+      
+      <title>Creamy pumpkin &amp; lentil soup</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Indian</cuisineType>
+                        
+        
+        <cuisineType>Spanish</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Intermediate</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/creamy-pumpkin-lentil-soup</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="17">
+                  
+      
+      <title>Curried parsnip soup</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Thai</cuisineType>
+                        
+        
+        <cuisineType>Greek</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Beginner</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/spiced-parsnip-soup</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="18">
+                  
+      
+      <title>Red onion gravy</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Mediterranean</cuisineType>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/red-onion-gravy</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="19">
+                  
+      
+      <title>Butternut squash pilaf</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Mexican</cuisineType>
+                        
+        
+        <cuisineType>Asian</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Advanced</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/butternut-squash-pilaf</sourceUrl>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="20">
+                  
+      
+      <title>Sausage &amp; maple swede traybake</title>
+                  
+      
+      <cuisineTypes>
+                        
+        
+        <cuisineType>Indian</cuisineType>
+                        
+        
+        <cuisineType>Spanish</cuisineType>
+                      
+      
+      </cuisineTypes>
+                  
+      
+      <difficultyLevel>Intermediate</difficultyLevel>
+                  
+      
+      <sourceUrl>https://www.bbcgoodfood.com/recipes/sausage-maple-swede-traybake</sourceUrl>
+                
+    
+    </recipe>
+          
+  
+    <recipe id="21">
+      <title>Chocolate Peanut Butter No-Bake Cookies</title>
+      <cuisineTypes>
+        <cuisineType>American</cuisineType>
+        <cuisineType>Mediterranean</cuisineType>
+      </cuisineTypes>
+      <difficultyLevel>Intermediate</difficultyLevel>
+      <sourceUrl>https://sallysbakingaddiction.com/chocolate-peanut-butter-no-bake-cookies/#tasty-recipes-70966</sourceUrl>
+    </recipe>
+  </recipes>
+    
+
+</recipeRecommendationInput>
